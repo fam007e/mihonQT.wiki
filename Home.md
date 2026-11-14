@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the **MihonQT** wiki — the desktop port of the
 [Mihon](https://github.com/mihonapp/mihon) manga reader, built with C++ and
 Qt 6.
