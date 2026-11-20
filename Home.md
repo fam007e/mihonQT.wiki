@@ -1,3 +1,5 @@
+# Home
+
 Welcome to the **MihonQT** wiki — the desktop port of the
 [Mihon](https://github.com/mihonapp/mihon) manga reader, built with C++ and
 Qt 6.
@@ -23,14 +25,26 @@ cmake --build build -j$(nproc)
 
 ## Highlights
 
-- **Double-page spread reader** with cover offset, wide-page detection and
-  RTL/LTR/vertical modes
+- **Double-page spread reader** — always manga-ordered (current page right,
+  next left), with cover offset, wide-page detection, and a per-chapter
+  memory: close mid-chapter and reopening resumes in double-page. Webtoon
+  (long strip) stays single-column.
+- **Native widget style support** — run the app with your desktop's own Qt
+  style (Breeze, Oxygen, Kvantum, Fusion, System default) or the built-in
+  Material look
 - **JavaScript extensions** — full HTML5 parsing with CSS selectors, running
   off the UI thread
 - **Mihon Android theming** — the same Material 3 palettes, plus AMOLED
 - **Library management** — categories, unread/download badges, filters,
   download queue, reading history
-- **Trackers-ready** architecture and local-source (CBZ/folder) support
+- **Integrated Trackers** — native support for **AniList**, **MyAnimeList (MAL)**,
+  and **MangaUpdates (Baka-Updates)** with score rating, progress auto-sync, and
+  pre-filled chapter counts
+- **Batch Chapter Management** — <kbd>Shift</kbd> + Click range selection,
+  "Mark previous chapters as read", and bulk download/bookmarking
+- **Statistics dashboard** — library overview, reading state, recent activity
+  and outside-library tracking
+- **Local-source support** — `.cbz` archives and folder image collections
 
 ## Links
 
